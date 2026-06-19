@@ -1,0 +1,85 @@
+# Mise à jour du module RH & Paie
+
+## 1. Génération automatique des bulletins de paie
+
+* Génération automatique du bulletin de paie à partir des données de présence.
+* Les retenues pour absences sont calculées automatiquement selon les pointages.
+* Synchronisation complète entre :
+
+  * Présences / Absences
+  * Bulletin de paie
+  * Ordre de virement bancaire
+* Toute modification des présences met automatiquement à jour les documents liés.
+
+## 2. Nouveau type de contrat
+
+* Ajout du type de contrat : **Indéterminé**.
+* Lorsque ce type est sélectionné :
+
+  * Ne jamais afficher le type de contrat dans :
+
+    * Attestation de travail
+    * Bulletin de paie
+    * Fiche employé
+    * Autorisation
+    * Avertissement
+    * Tout autre document généré
+
+## 3. Suppression de la mention de génération
+
+* Supprimer définitivement la mention :
+
+  * « Généré le … »
+* Cette mention ne doit apparaître dans aucun document PDF ou impression.
+
+## 4. Ordre de virement bancaire (PDF)
+
+### Modifications
+
+* Supprimer le texte :
+
+  * « Des retenues sur absences non justifiées ont été déduites du salaire brut. »
+* Ne jamais afficher les détails des retenues dans le document final.
+* Afficher uniquement le montant final après calcul.
+* Le montant affiché doit déjà inclure toutes les retenues applicables.
+* Remplacer l’intitulé :
+
+  * « Net à virer »
+  * par :
+  * « Montant »
+
+## 5. Entête société
+
+* Ajouter automatiquement l’entête complet de la société sur tous les documents :
+
+  * Nom de la société
+  * Adresse
+  * Téléphone
+  * E-mail
+  * IF
+  * ICE
+  * RC
+  * CNSS
+  * Patente (si renseignée)
+  * Logo
+
+### Documents concernés
+
+* Attestation de travail
+* Bulletin de paie
+* Avertissement
+* Autorisation
+* Ordre de virement bancaire
+* Fiche employé
+* Tous les documents RH générés
+
+## 6. Cohérence des calculs
+
+* Une seule source de calcul pour :
+
+  * Salaire brut
+  * Retenues
+  * Absences
+  * Salaire net
+  * Montant du virement
+* Garantir que tous les documents affichent exactement les mêmes montants.

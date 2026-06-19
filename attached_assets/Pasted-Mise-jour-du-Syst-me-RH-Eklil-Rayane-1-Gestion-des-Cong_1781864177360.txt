@@ -1,0 +1,100 @@
+Mise à jour du Système RH – Eklil Rayane
+1. Gestion des Congés
+•	Ajouter un module Demande de Congé.
+•	Génération automatique d’un PDF professionnel avec :
+o	En-tête complet de la société.
+o	Informations de l’employé :
+	Nom et prénom
+	CIN
+	Matricule
+	Poste
+	Département
+o	Type de congé
+o	Date de début
+o	Date de fin
+o	Nombre de jours
+o	Signature employé
+o	Signature responsable
+o	Signature Direction
+2. Gestion des Avertissements et Autorisations
+•	Accorder les droits de :
+o	Modification des avertissements.
+o	Suppression des avertissements.
+o	Modification des autorisations.
+o	Suppression des autorisations.
+3. Documents Officiels
+Ajouter l’en-tête complet de la société dans :
+•	Avertissements
+•	Autorisations
+•	Demandes de congé
+L’en-tête doit contenir :
+•	Logo
+•	Nom de la société
+•	Adresse
+•	Téléphone
+•	E-mail
+•	ICE / IF / RC
+4. Informations Employé
+Dans les avertissements et autorisations, afficher automatiquement :
+Informations personnelles
+•	Nom complet
+•	CIN
+•	Date de naissance
+•	Téléphone
+•	Adresse
+Informations professionnelles
+•	Matricule
+•	Poste
+•	Département
+•	Date d’embauche
+•	Type de contrat
+5. Fiche Employé Complète
+Lors du clic sur un employé, afficher une fiche détaillée contenant :
+Informations professionnelles
+•	Matricule
+•	Département
+•	Poste
+•	Date d’embauche
+•	Type de contrat
+•	Statut
+Salaire et primes
+•	Salaire de base
+•	Primes
+•	Avances
+•	Retenues
+•	Salaire net
+Historique
+•	Présences
+•	Absences
+•	Congés
+•	Avertissements
+•	Autorisations
+•	Bulletins de paie générés
+6. Import Excel
+Ajouter une fonctionnalité d’importation Excel des employés.
+Colonnes acceptées :
+•	Nom
+•	Prénom
+•	CIN
+•	Téléphone
+•	Adresse
+•	Date de naissance
+•	Date d’embauche
+•	Département
+•	Poste
+•	Salaire
+•	Type de contrat
+•	RIB
+•	CNSS
+Fonctionnalités :
+•	Validation des données.
+•	Détection des doublons.
+•	Mise à jour automatique si l’employé existe déjà.
+7. Finalisation
+Après implémentation :
+•	Vérifier toutes les fonctionnalités.
+•	Corriger les erreurs éventuelles.
+•	Générer la version finale de production.
+•	Fournir le système complet prêt au téléchargement.
+•	Inclure la base de données et toutes les dépendances nécessaires.
+
